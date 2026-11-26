@@ -1,0 +1,97 @@
+﻿id,sentence,mode,corrected,error_categories,rules_retrieved,grounded,latency_s,reply,explanation_correct,notes
+1,Yesterday I go to market and I buy some fruit.,rag,Yesterday I went to the market and bought some fruit.,verb_tense,G08;G12;G01,True,2.94,"Good job using the past tense time word 'Yesterday'! 🌟 
+
+Here is the correct sentence:
+""Yesterday I went to the market and bought some fruit.""
+
+In English, irregular verbs change their form in the past simple: **go** becomes **went** and **buy** becomes **bought**.
+
+What fruit did you buy?",,
+1,Yesterday I go to market and I buy some fruit.,no_rag,Yesterday I went to the market and I bought some fruit.,verb_tense;articles,,False,0.97,"Good job using ""some fruit""! 
+
+Correction: ""Yesterday I went to the market and I bought some fruit.""
+
+Explanation: For past actions, we use the past tense. So ""go"" becomes ""went"" and ""buy"" becomes ""bought"". Also, we usually say ""to **the** market"".
+
+What fruit did you buy?",,
+2,She have two brothers and one sister.,rag,She has two brothers and one sister.,subject_verb_agreement,G22;G34;G03,True,0.86,"Good job talking about family! 
+
+Correct: ""She has two brothers and one sister.""
+
+In the present simple, add -s to the verb after he, she, or it, and the special form for 'have' is 'has'.
+
+How old is your brother?",,
+2,She have two brothers and one sister.,no_rag,She has two brothers and one sister.,subject_verb_agreement,,False,0.99,"Good try! You wrote: ""She have two brothers and one sister."" We should say: ""She *has* two brothers and one sister."" For ""he,"" ""she,"" or ""it,"" we use ""has"" instead of ""have."" Tell me, do you have any brothers or sisters?",,
+3,I have 20 years old.,rag,I am 20 years old.,l1_interference,G04;G29;G17,True,1.1,"Good try using numbers! We say: **I am 20 years old**. In English, we use the verb 'be' for age, not 'have' [G04]. How are you feeling today?",,
+3,I have 20 years old.,no_rag,I am 20 years old.,verb_tense,,False,0.85,"Good job trying to tell me your age! In English, we say ""I am 20 years old"" using the verb 'to be' (am) instead of 'have'. How are you celebrating your birthday?",,
+4,I am agree with you.,rag,I agree with you.,l1_interference,G38;G19;G30,True,0.89,"Good job writing a complete sentence! In English, we say: ""I agree with you."" (Remember: 'agree' is a verb, so we do not use 'am' before it like in French). Why do you agree?",,
+4,I am agree with you.,no_rag,I agree with you.,l1_interference,,False,0.95,"Good try using this useful phrase! 
+
+Correct: I **agree** with you.
+
+Explanation: In French, you say ""je suis d'accord"" with the verb *to be*, but in English we use the verb *agree* directly. So we say ""I agree"" instead of ""I am agree"".
+
+What do you like to do on the weekend?",,
+5,He don't like football.,rag,He doesn't like football.,subject_verb_agreement,G05;G31;G17,True,1.19,"Good try! You used the right subject.
+
+Here is a natural way to say it: **""He doesn't like football.""**
+
+Explanation: With ""he"", we use **doesn't** instead of ""don't"", and we do not add -s to the main verb after doesn't (Rule G05).
+
+What sport do you like?",,
+5,He don't like football.,no_rag,He doesn't like football.,subject_verb_agreement,,False,0.84,"Good try using a negative sentence! We should say: ""He doesn't like football."" In English, we use ""doesn't"" (does not) for he, she, and it in the present simple tense. Do you like playing sports?",,
+6,I live in Chad since 2020.,rag,I have lived in Chad since 2020.,l1_interference,G29;G11;G28,True,0.94,"You used the name of the country well! In English, we say: ""I have lived in Chad since 2020."" (Rule G29: we use 'since' with the present perfect, not the simple present, for actions continuing until now.) How do you like living there?",,
+6,I live in Chad since 2020.,no_rag,I have lived in Chad since 2020.,verb_tense,,False,1.12,"Good job using the present simple tense! You can say: ""I have lived in Chad since 2020."" In English, we use ""have lived"" with ""since"" for an action that started in the past and continues now. What do you like to do in Chad?",,
+7,We need more informations about the course.,rag,We need more information about the course.,plurals_countability,G27;G31;G15,True,1.35,"You used 'need' very well! Here is a correction: 'We need more information about the course.' Note that 'information' is an uncountable noun in English, so it has no plural -s.",,
+7,We need more informations about the course.,no_rag,We need more information about the course.,plurals_countability,,False,0.88,"Good job using ""we need""! 
+
+Correct sentence: ""We need more information about the course.""
+
+Mistake explanation: The word ""information"" is uncountable in English, so we do not add an ""s"" to the end. 
+
+What would you like to know about the course?",,
+8,My sister is more tall than me.,rag,My sister is taller than me.,lexical_choice,G18;G22;G21,True,1.16,"Good job using the comparative form to talk about your sister! 
+
+Corrected: My sister is taller than me. 
+
+Explanation: For short adjectives, add -er + than, so we say ""taller than"" instead of ""more tall than"" [G18].
+
+Is your brother taller than you too?",,
+8,My sister is more tall than me.,no_rag,My sister is taller than me.,lexical_choice,,False,0.88,"Good job using the comparison! You can say: ""My sister is taller than me."" When we compare two people with short adjectives like ""tall"", we add ""-er"" to the word instead of using ""more"". Would you like to tell me more about your sister?",,
+9,I am going at school every day.,rag,I go to school every day.,verb_tense;prepositions,G06;G27;G12,True,1.03,"Good try using 'every day'! Here is a better way: ""I go to school every day."" We use the present simple for habits ([G06]), and we do not use 'at' after 'go' ([G12]). What is your favorite subject at school?",,
+10,There is many people in the street.,no_rag,There are many people in the street.,subject_verb_agreement,,False,3.55,"Good job using ""in the street""! You wrote ""There is many people,"" but we say ""There are many people"" because ""people"" is plural. What are you doing today?",,
+11,Where you live?,rag,Where do you live?,word_order,G26;G29;G17,True,0.96,"Good try asking a question! Correct sentence: **Where do you live?** 
+
+*Explanation:* In English questions, we put 'do' or 'does' before the subject [G26]. 
+
+Where do you live?",,
+11,Where you live?,no_rag,Where do you live?,verb_tense,,False,1.4,"Good try asking a question! 😊 It should be: ""Where do you live?"" In English questions, we usually need ""do"" before the subject. Where do you like to spend your weekends?",,
+12,He is the most tall student in the class.,rag,He is the tallest student in the class.,lexical_choice,G19;G18;G34,True,0.88,"Good job using a superlative! We say, ""He is the tallest student in the class."" Remember rule [G19]: for short adjectives like ""tall,"" we add ""-est"" instead of using ""most."" So it is ""the tallest,"" not ""the most tall."" Who is the tallest person in your family?",,
+12,He is the most tall student in the class.,no_rag,He is the tallest student in the class.,lexical_choice,,False,0.88,"Good try! You used the superlative well. Here is the correct sentence: ""He is the **tallest** student in the class."" We add ""-est"" to short adjectives like ""tall"" instead of using ""most tall"". What do you like to do in class?",,
+13,I want to going to the market tomorrow.,rag,I want to go to the market tomorrow.,verb_tense,G27;G12;G31,True,0.86,"You used 'want' very nicely! Here is the correct way to say it: 'I want to go to the market tomorrow.' After 'want', we use 'to' + base verb, like 'to go'. What will you buy at the market?",,
+13,I want to going to the market tomorrow.,no_rag,I want to go to the market tomorrow.,verb_tense,,False,0.97,"You used 'want to' very well! 
+
+Correct sentence: *I want to go to the market tomorrow.*
+
+After 'want to', we use the base form of the verb, like 'go' instead of 'going'. 
+
+What do you want to buy at the market?",,
+14,Last week I have visited my grandmother.,rag,Last week I visited my grandmother.,verb_tense,G28;G07;G09,True,0.94,"Good job using the past time phrase 'Last week'! Here is a better way to say it: ""Last week I visited my grandmother."" We use the past simple, not the present perfect, with finished-time words like 'last week'. What did you do with your grandmother?",,
+14,Last week I have visited my grandmother.,no_rag,Last week I visited my grandmother.,verb_tense,,False,0.88,"Good job using the past time phrase ""Last week""! 
+
+Corrected: ""Last week I visited my grandmother.""
+
+We use the simple past tense (visited) for a finished action at a specific time in the past. We do not use ""have visited"" here.
+
+What did you do with your grandmother?",,
+15,I bought a book at the library yesterday.,rag,I bought a book at the bookshop yesterday.,false_friends,G02;G34;G35,True,0.8,"You used the past tense very well! Just remember, 'library' means a place to read or borrow books, but a shop that sells books is a 'bookshop'. Did you like the book?",,
+15,I bought a book at the library yesterday.,no_rag,,,,True,0.96,"You used the past tense correctly with ""bought""! Buying a book is a nice way to spend the day. What is the title of the book you got?",,
+9,I am going at school every day.,no_rag,I go to school every day.,prepositions,,False,3.08,"Good job using the present continuous for your plan! You can say: ""I go to school every day."" We use ""go to"" instead of ""at"" for going to a place. What is your favorite subject at school?",,
+10,There is many people in the street.,rag,There are many people in the street.,subject_verb_agreement,G14;G11;G25,True,1.43,"Good job using ""in the street""! 
+
+Correct sentence: There **are** many **people** in the street.
+
+* **people** is plural, so we use **are** instead of ""is"" ([G14]).
+* ""People"" is already plural, so we do not add an -s ([G14]).
+
+What are you doing today?",,

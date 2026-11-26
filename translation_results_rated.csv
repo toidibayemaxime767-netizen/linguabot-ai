@@ -1,0 +1,51 @@
+id	french	mode	source	english	alternatives	example_en	note	latency_s	translation_correct	comments
+1	maison	no_rag	ai	house	home	I live in a big house.		3.49	1	
+1	maison	rag	lexicon	house	home	This is my house.	'House' is the building; 'home' is the place where you live.	0	1	
+2	bibliothèque	no_rag	ai	library	bookcase	I borrow books from the library.	"Be careful: a bookcase (for your home) is called a 'bookcase', whereas 'library' is the place where you borrow books."	6.53	1	
+2	bibliothèque	rag	lexicon	library		I read books in the library.	False friend: a 'library' is a 'bibliothèque'. A shop is a 'bookshop'.	0	1	
+3	actuellement	no_rag	ai	currently	at the moment;now	I am currently learning English.	Attention : actuellement ne se traduit pas par 'actually' (qui signifie 'en fait').	1.55	1	
+3	actuellement	rag	lexicon	currently	at the moment	I am currently studying English.	False friend: 'actually' means 'en fait'.	0	1	
+4	écouter	no_rag	ai	to listen	to hear	I like to listen to music.	Don't forget the preposition 'to' after 'listen' (listen to music).	0.9	1	
+4	écouter	rag	lexicon	to listen to	to listen	I listen to music every day.	Say 'listen TO' something; French has no preposition here.	0	1	
+5	j'ai faim	no_rag	ai	I am hungry	I'm hungry	"I am hungry, let's eat."	"En anglais, on utilise le verbe 'to be' (être) et non 'to have' (avoir) pour exprimer la faim."	8.24	1	
+5	j'ai faim	rag	lexicon	I am hungry		I am hungry. Let's eat!	"In English we use 'be' (I am ...), not 'have'."	0	1	
+6	attendre	no_rag	ai	to wait	to wait for	I wait for the bus.	"In French you say 'attendre quelqu'un' directly, but in English you usually need 'to wait FOR someone'."	1.8	1	
+6	attendre	rag	lexicon	to wait	to wait for	Please wait here.	False friend: 'to attend' means 'assister à'. Say 'wait FOR someone'.	0	1	
+7	chaussure	no_rag	ai	shoe	shoes	I need a new pair of shoes.		9.01	1	
+7	chaussure	rag	ai	shoe	shoes	I need a new shoe.		8.8	1	
+8	parapluie	no_rag	ai	umbrella		"Take your umbrella, it is raining."		0.7	1	
+8	parapluie	rag	ai	umbrella		"Take your umbrella, it is raining."		2.25	1	
+9	embouteillage	no_rag	ai	traffic jam	traffic	I was late because of a big traffic jam.	"En anglais, on utilise souvent deux mots ('traffic jam') pour dire embouteillage."	9.83	1	
+9	embouteillage	rag	ai	traffic jam	traffic	I was late because of a big traffic jam.		1.56	1	
+10	se dépêcher	no_rag	ai	to hurry	to hurry up	"Please hurry, we are late!"	"En anglais, on utilise souvent le verbe seul 'to hurry' ou 'to hurry up'."	4.1	1	
+10	se dépêcher	rag	ai	to hurry	to rush	"Please hurry, we are late."	"En français on utilise un verbe pronominal (se dépêcher), mais en anglais on dit simplement 'to hurry'."	1.64	1	
+11	rendez-vous	no_rag	ai	appointment	date;meeting	I have a doctor's appointment at 3 PM.	"Use 'appointment' for professional or medical meetings, and 'date' for romantic ones. Do not use 'rendez-vous' in English."	1.03	1	
+11	rendez-vous	rag	ai	appointment	meeting	I have an appointment with the doctor.	"False friend warning: 'rendez-vous' is used in English, but mainly for a meeting or a doctor's visit, not a romantic date (which is just 'date')."	4.09	1	
+12	il pleut	no_rag	ai	it is raining	it rains	Take an umbrella because it is raining.		2.48	1	
+12	il pleut	rag	ai	it is raining	it rains	Take an umbrella because it is raining.	"In English, weather phrases always need a subject ('it')."	1.43	1	
+13	quelquefois	no_rag	ai	sometimes	from time to time	I sometimes drink tea for breakfast.		1.02	1	
+13	quelquefois	rag	ai	sometimes	at times	I sometimes drink tea for breakfast.		1.42	1	
+14	je suis en retard	no_rag	ai	I am late	I'm running late	I am late for school.	"In English, use the adjective 'late' rather than a noun."	0.82	1	
+14	je suis en retard	rag	ai	I am late	I'm late	I am late for school.	"In English, we say 'late' (adjective) rather than 'in a delay'."	1.43	0	
+15	boîte	no_rag	ai	box	tin;can	My pen is in the box.		0.81	1	
+15	boîte	rag	ai	box	tin;can	My cat likes to sleep in a cardboard box.	"Be careful, 'boîte' can mean a box, a tin (for food), or a nightclub in slang, but 'box' is the most common translation."	1.64	1	
+16	fleuve	no_rag	ai	river	large river	The Amazon is a very long river.	"In English, 'river' is used for both 'rivière' and 'fleuve', though 'large river' can specify a fleuve."	0.92	1	
+16	fleuve	rag	ai	river	large river	The Amazon is a very long river.	"In French, 'fleuve' means a river that flows into the sea, while 'rivière' flows into another river. In English, both are usually just called 'river'."	1.85	1	
+17	orage	no_rag	ai	storm	thunderstorm	There is a big storm outside.		0.84	1	
+17	orage	rag	ai	storm	thunderstorm	There is a big storm outside.		1.33	1	
+18	pêcheur	no_rag	ai	fisherman	angler	The fisherman catches fish in the river.		0.81	1	
+18	pêcheur	rag	ai	fisherman		The fisherman catches fish in the morning.		4.08	1	
+19	la rentrée	no_rag	ai	back to school	start of the new term	I need to buy new books for the back to school.	There is no direct English equivalent; it is usually translated as 'back to school' or 'start of the new term'.	1.13	1	
+19	la rentrée	rag	ai	back to school	start of the new term	I need a new bag for the back to school.	There is no direct single-word equivalent in English; 'back to school' is the most common translation.	3.54	1	
+20	se souvenir	no_rag	ai	to remember	to recall	I always remember his name.	"Unlike French 'se souvenir de', English 'to remember' is followed directly by the object without any preposition."	1.54	1	
+20	se souvenir	rag	ai	to remember	to recall	I always remember his name.	"Unlike the French verb 'se souvenir', the English verb 'to remember' takes a direct object without any preposition."	2.14	1	
+21	emprunter	no_rag	ai	to borrow	to take out	Can I borrow your pen?	Be careful not to confuse 'borrow' (recevoir) with 'lend' (prêter).	1.03	0	
+21	emprunter	rag	ai	to borrow	to take	Can I borrow your pen?	Do not confuse with 'to lend' (prêter).	1.57	0	
+22	gentil	no_rag	ai	kind	nice	She is a very kind person.		3	1	
+22	gentil	rag	ai	kind	nice	She is a very kind person.		1.98	1	
+23	épicerie	no_rag	ai	grocery store	grocer's	I need to buy some milk at the grocery store.	"False friend warning: 'grocery' or 'grocery store' is where you buy food, whereas 'epicerie fine' translates to 'delicatessen'."	1.76	1	
+23	épicerie	rag	ai	grocery store	supermarket	I buy fruit at the grocery store.		2.2	0	
+24	j'aimerais un café	no_rag	ai	I would like a coffee	I'd like a coffee	"I would like a coffee, please."		1.16	1	
+24	j'aimerais un café	rag	ai	I would like a coffee	I'd like a coffee	"I would like a coffee, please."	Use 'I would like' (or 'I'd like') to politely ask for something in English.	1.3	1	
+25	nous habitons à N'Djaména	no_rag	ai	we live in N'Djamena		We live in a big house.	"L'entrée contient une phrase entière et non un seul mot, mais voici sa traduction."	1.77	0	
+25	nous habitons à N'Djaména	rag	ai	we live in N'Djamena		We live in N'Djamena.		1.78		
